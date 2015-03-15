@@ -1,5 +1,5 @@
 ## Action Everywhere for Thinking Rock
-Action Everywhere for Thinking Rock is an Android app for viewing your actions from the [http://www.thinkingrock.com.au/ Thinking Rock] desktop application. You can create personalized action lists and synchronize your actions using Dropbox. The main highlights of the app are
+Action Everywhere for Thinking Rock is an Android app for viewing your actions from the [Thinking Rock](http://www.thinkingrock.com.au/) desktop application. You can create personalized action lists and synchronize your actions using Dropbox. The main highlights of the app are
 
 * Easy syncing
  This app uses Dropbox to sync your Thinking Rock file in one-way: from desktop to mobile. Your original Thinking Rock file will not be modified.
