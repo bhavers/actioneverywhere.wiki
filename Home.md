@@ -14,25 +14,6 @@ Action Everywhere is available for free in the Google Play app store. Search for
 
 [![](http://www.android.com/images/brand/get_it_on_play_logo_large.png)](http://play.google.com/store/apps/details?id=nl.handypages.trviewer)
 
-[http://play.google.com/store/apps/details?id=nl.handypages.trviewer http://www.android.com/images/brand/get_it_on_play_logo_large.png]
-
-## Screenshots
-
-[http://www.actioneverywhere.com/ http://wiki.actioneverywhere.googlecode.com/git/01Start.png] 
-[http://www.actioneverywhere.com/ http://wiki.actioneverywhere.googlecode.com/git/02list.png] 
-
-Left: Start screen all lists,   right: Actions on a list
-
-[http://www.actioneverywhere.com/ http://wiki.actioneverywhere.googlecode.com/git/03Actiondetails.png]
-[http://www.actioneverywhere.com/ http://wiki.actioneverywhere.googlecode.com/git/04Customlists.png]
-
-Left: Details of an action,   right: Add custom lists
-
-[http://www.actioneverywhere.com/ http://wiki.actioneverywhere.googlecode.com/git/05Filterlist.png]
-[http://www.actioneverywhere.com/ http://wiki.actioneverywhere.googlecode.com/git/06Submitthought.png]
-
-Left: Apply filters on a list,   right: Submit a thought
-
 ## What you need
 Action Anywhere works with:
 
